@@ -1,0 +1,15 @@
+{
+  "name": "qpost",
+  "version": "0.5.0",
+  "description": "Publish, schedule, draft, retry, and inspect stats for videos and photos across TikTok, Instagram Reels, and YouTube Shorts via QPost MCP.",
+  "author": {
+    "name": "QPost",
+    "email": "support@qpost.dev",
+    "url": "https://qpost.dev"
+  },
+  "homepage": "https://qpost.dev",
+  "repository": "https://github.com/arslan2012/qpost-mcp",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills"
+}

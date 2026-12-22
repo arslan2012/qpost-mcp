@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qpost": {
+      "type": "http",
+      "url": "https://qpost.dev/mcp"
+    }
+  }
+}

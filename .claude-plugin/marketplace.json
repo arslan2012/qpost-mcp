@@ -1,0 +1,17 @@
+{
+  "name": "qpost",
+  "owner": {
+    "name": "QPost",
+    "email": "support@qpost.dev",
+    "url": "https://qpost.dev"
+  },
+  "plugins": [
+    {
+      "name": "qpost",
+      "source": "./",
+      "description": "Publish, schedule, draft, retry, and check stats for videos and photos across TikTok, Instagram Reels, and YouTube Shorts via QPost MCP (OAuth 2.1 + /qpost skill).",
+      "version": "0.5.0",
+      "category": "social-media"
+    }
+  ]
+}
