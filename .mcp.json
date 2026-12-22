@@ -2,7 +2,8 @@
   "mcpServers": {
     "qpost": {
       "type": "http",
-      "url": "https://qpost.dev/mcp"
+      "url": "https://qpost.dev/mcp",
+      "oauth_resource": "https://qpost.dev/mcp"
     }
   }
 }
