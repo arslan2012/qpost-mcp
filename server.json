@@ -6,7 +6,7 @@
     "url": "https://github.com/arslan2012/qpost-mcp",
     "source": "github"
   },
-  "version": "0.4.0",
+  "version": "0.5.1",
   "websiteUrl": "https://qpost.dev",
   "remotes": [
     {
@@ -15,8 +15,8 @@
       "headers": [
         {
           "name": "x-api-key",
-          "description": "API key from your QPost dashboard (Settings > API Keys)",
-          "isRequired": true,
+          "description": "Optional API key from your QPost dashboard (Settings > API Keys). Not required when connecting via MCP OAuth 2.1.",
+          "isRequired": false,
           "isSecret": true,
           "format": "string"
         }
