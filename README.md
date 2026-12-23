@@ -1,10 +1,10 @@
 # qpost-mcp
 
-MCP server & plugin for [QPost](https://qpost.dev) — lets AI agents (Claude, Codex, Cursor, and custom MCP clients) schedule and publish video/image posts to YouTube, TikTok, and Instagram through QPost's hosted API.
+MCP server & plugin for [QPost](https://qpost.dev) — lets AI agents (Claude, Codex, Cursor, and custom MCP clients) schedule and publish video, image, and text posts to YouTube, TikTok, Instagram, LinkedIn, and Bluesky (with free multi-account support per platform) through QPost's hosted API.
 
 ## Quick Start (1-Click OAuth 2.1 — No API Key Needed)
 
-Connect your YouTube, TikTok, and Instagram accounts once at [qpost.dev/accounts](https://qpost.dev/accounts), then pick the setup that matches your client.
+Connect your YouTube, TikTok, Instagram, LinkedIn, and Bluesky accounts (including multiple accounts per platform) at [qpost.dev/accounts](https://qpost.dev/accounts), then pick the setup that matches your client.
 
 ### 1. Plugin Bundle (MCP Connector + `/qpost` Skill for Claude & Codex)
 
@@ -66,9 +66,9 @@ claude mcp add qpost -e QPOST_API_KEY=your_key_here -- npx -y qpost-mcp
 
 | Tool | Description |
 |---|---|
-| `list_connected_accounts` | List connected YouTube/TikTok/Instagram accounts, `status`, and `autoRefresh` info |
+| `list_connected_accounts` | List all connected YouTube/TikTok/Instagram/LinkedIn/Bluesky accounts (`id`, `label`, `status`, `autoRefresh`) |
 | `get_account_stats` | Get account-level TikTok stats (followers, following, likes, video count) |
-| `create_post` | Create and publish (or schedule/draft) a post with video or image media |
+| `create_post` | Create and publish (or schedule/draft) a post. Pass optional `account` (handle/name) or `accountId` per platform, or omit both to publish to all connected accounts on that platform |
 | `list_posts` | List posts, optionally filtered by status or platform |
 | `get_post` | Get a single post by ID, including async TikTok/Instagram status and public URL |
 | `get_post_stats` | Views, likes, comments and shares for a published post, plus its public URL |
