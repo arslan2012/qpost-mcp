@@ -68,7 +68,7 @@ claude mcp add qpost -e QPOST_API_KEY=your_key_here -- npx -y qpost-mcp
 |---|---|
 | `list_connected_accounts` | List all connected YouTube/TikTok/Instagram/LinkedIn/Bluesky accounts (`id`, `label`, `status`, `autoRefresh`) |
 | `get_account_stats` | Get account-level TikTok stats (followers, following, likes, video count) |
-| `create_post` | Create and publish (or schedule/draft) a post. Pass optional `account` (handle/name) or `accountId` per platform, or omit both to publish to all connected accounts on that platform |
+| `create_post` | Create and publish (or schedule/draft) a post across TikTok, Instagram (Reels, Post, or Story via `postType`), YouTube, LinkedIn, and Bluesky. Pass optional `account` (handle/name) or `accountId` per platform, or omit both to publish to all connected accounts on that platform |
 | `list_posts` | List posts, optionally filtered by status or platform |
 | `get_post` | Get a single post by ID, including async TikTok/Instagram status and public URL |
 | `get_post_stats` | Views, likes, comments and shares for a published post, plus its public URL |
@@ -84,7 +84,7 @@ The hosted MCP server exposes reusable workflow prompts (`qpost`, `publish-video
 
 The local stdio server can read files from your machine, so `create_post` accepts `mediaPath` as well as `mediaUrl`. The hosted endpoint cannot reach your disk — it takes `mediaUrl` / `imageUrls`, or `mediaBase64` with an optional `mediaFilename` to set the MIME type.
 
-Full request/response shapes and per-platform metadata options (YouTube category/privacy, TikTok privacy level, Instagram media type, etc.) are documented at [qpost.dev/docs](https://qpost.dev/docs) — this server is a thin wrapper over that same REST API.
+Full request/response shapes and per-platform metadata options (YouTube category/privacy, TikTok privacy level and `DRAFT_TO_INBOX`, Instagram `postType` for Reels, Post, or Story, etc.) are documented at [qpost.dev/docs](https://qpost.dev/docs) — this server is a thin wrapper over that same REST API.
 
 Both the stdio server and the hosted endpoint speak MCP 2026-07-28 and still accept clients on 2025-era protocol versions. The stdio server needs Node 20+.
 
